@@ -1,44 +1,44 @@
 
 # Hi, I'm Aimen Abbas 👋
 
-### Web Developer | SEO & GEO Specialist | Digital Marketer
+### Web Developer | Digital Marketer
 
-Passionate about technology, web development, and building creative digital solutions.
+Passionate about technology, web development, digital marketing, and building creative digital solutions.
 
 ---
 
 ## 👩‍💻 About Me
 
-I am an aspiring Web Developer with an interest in modern web technologies, problem-solving, and AI-powered development.
+I am an aspiring Web Developer and Digital Marketing enthusiast with a strong interest in modern web technologies, problem-solving, and online growth strategies.
 
-- 💻 Passionate about building modern websites.
-- 🌱 Always learning new technologies.
-- 🤖 Exploring AI-assisted development.
-- 🔍 Interested in SEO and GEO.
-- 🚀 Building practical web development projects.
-- 🎯 Working towards becoming a professional Full-Stack Developer.
+- 💻 Passionate about building modern and responsive websites.
+- 📈 Interested in Digital Marketing and online growth strategies.
+- 🌱 Continuously learning and improving my technical skills.
+- 🤖 Exploring AI-assisted development and intelligent tools.
+- 🚀 Building practical projects and real-world solutions.
+- 🎯 Working towards becoming a professional developer.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Languages & Technologies**
+### Languages & Web Technologies
 - HTML5
 - CSS3
 - JavaScript
 - React.js
 - Tailwind CSS
 
-**SEO & Digital Marketing**
-- SEO
-- GEO
-- Keyword Research
-- On-Page SEO
+### Digital Marketing
+- Digital Marketing
+- Social Media Marketing
 - Content Writing
+- Keyword Research
+- Online Marketing Strategies
 
-**Tools & Platforms**
+### Tools & Platforms
 - Git & GitHub
-- VS Code
+- Visual Studio Code
 - WordPress
 - Supabase
 - Google Search Console
@@ -53,43 +53,55 @@ I am an aspiring Web Developer with an interest in modern web technologies, prob
 ## 📚 Currently Learning
 
 - Advanced JavaScript
-- React.js
-- Tailwind CSS
+- React.js & Component-Based Architecture
+- Tailwind CSS & Responsive Design
 - Backend Development
-- Supabase
-- Git & GitHub
+- Database Management with Supabase
+- Git & GitHub Workflows
 - AI-Assisted Development
 
 ---
 
 ## 🚀 Projects
 
-| Project | Description |
-|---|---|
-| DentalCare | Dental Clinic Website |
-| AIMII ROYAL | Gold Jewellery Website |
-| EVENTORA | Event Booking Platform |
-| NEXAFLOW | SaaS Dashboard |
+I enjoy building practical projects to strengthen my development skills and create useful digital solutions.
+
+| Project | Description | Links |
+|---|---|---|
+| DentalCare | Dental Clinic Website | [GitHub](https://github.com/aimenabbas357-star/DentalCare) · [Live Demo](https://aimenabbas357-star.github.io/DentalCare/) |
+| AIMII ROYAL | Gold Jewellery Website | [GitHub](https://github.com/aimenabbas357-star/aimii-royal) · [Live Demo](https://aimenabbas357-star.github.io/aimii-royal/) |
 
 ---
 
 ## 🎯 Goals & Vision
 
-- Build modern web applications.
+- Build modern and user-friendly web applications.
 - Become a professional Full-Stack Developer.
-- Improve problem-solving skills.
+- Develop strong digital marketing skills.
+- Improve problem-solving abilities.
+- Explore AI-powered development.
 - Contribute to open-source projects.
 - Create impactful digital solutions.
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-- GitHub: [Aimen Abbas](https://github.com/aimenabbas357-star)
-- Email: aimenabbas357@gmail.com
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aimenabbas357-star&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aimenabbas357-star&layout=compact&theme=tokyonight)
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🤝 Connect With Me
+
+- **GitHub:** [Aimen Abbas](https://github.com/aimenabbas357-star)
+- **Email:** aimenabbas357@gmail.com
+
+---
+
+### 💫 My Motto
 
 "Building skills today, creating possibilities for tomorrow."
+
+⭐ Thanks for visiting my profile!
