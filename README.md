@@ -3,26 +3,23 @@
 
 ### Web Developer | Digital Marketer
 
-Passionate about technology, web development, digital marketing, and building creative digital solutions.
+Welcome to my GitHub profile! I'm passionate about building modern, responsive websites and creating digital solutions that help businesses grow online.
 
 ---
 
 ## 👩‍💻 About Me
 
-I am an aspiring Web Developer and Digital Marketing enthusiast with a strong interest in modern web technologies, problem-solving, and online growth strategies.
-
-- 💻 Passionate about building modern and responsive websites.
-- 📈 Interested in Digital Marketing and online growth strategies.
-- 🌱 Continuously learning and improving my technical skills.
-- 🤖 Exploring AI-assisted development and intelligent tools.
-- 🚀 Building practical projects and real-world solutions.
-- 🎯 Working towards becoming a professional developer.
+- 💻 I'm a Web Developer and Digital Marketer.
+- 🌱 Currently improving my skills in React.js and modern web technologies.
+- 🎯 Interested in creating responsive websites and user-friendly interfaces.
+- 🚀 Learning, building, and improving through practical projects.
+- 📍 Based in Faisalabad, Pakistan.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Languages & Web Technologies
+### Frontend Development
 - HTML5
 - CSS3
 - JavaScript
@@ -31,10 +28,10 @@ I am an aspiring Web Developer and Digital Marketing enthusiast with a strong in
 
 ### Digital Marketing
 - Digital Marketing
-- Social Media Marketing
+- SEO
 - Content Writing
 - Keyword Research
-- Online Marketing Strategies
+- On-Page SEO
 
 ### Tools & Platforms
 - Git & GitHub
@@ -45,43 +42,42 @@ I am an aspiring Web Developer and Digital Marketing enthusiast with a strong in
 - Google Analytics 4
 - Ahrefs
 - Semrush
-- ChatGPT
-- Gemini
 
 ---
 
 ## 📚 Currently Learning
 
 - Advanced JavaScript
-- React.js & Component-Based Architecture
-- Tailwind CSS & Responsive Design
-- Backend Development
-- Database Management with Supabase
-- Git & GitHub Workflows
-- AI-Assisted Development
+- React.js
+- TypeScript
+- Next.js
+- AI-Enabled Product Development
 
 ---
 
-## 🚀 Projects
+## 🚀 My Projects
 
-I enjoy building practical projects to strengthen my development skills and create useful digital solutions.
+### 1. DentalCare Website
+A professional dental clinic website built using HTML, CSS, and Tailwind CSS.
 
-| Project | Description | Links |
-|---|---|---|
-| DentalCare | Dental Clinic Website | [GitHub](https://github.com/aimenabbas357-star/DentalCare) · [Live Demo](https://aimenabbas357-star.github.io/DentalCare/) |
-| AIMII ROYAL | Gold Jewellery Website | [GitHub](https://github.com/aimenabbas357-star/aimii-royal) · [Live Demo](https://aimenabbas357-star.github.io/aimii-royal/) |
+- [GitHub Repository](https://github.com/aimenabbas357-star/DentalCare)
+- [Live Demo](https://aimenabbas357-star.github.io/DentalCare/)
+
+### 2. AIMII ROYAL
+A gold jewellery website featuring a modern design and responsive layout.
+
+- [GitHub Repository](https://github.com/aimenabbas357-star/aimii-royal)
+- [Live Demo](https://aimenabbas357-star.github.io/aimii-royal/)
 
 ---
 
 ## 🎯 Goals & Vision
 
-- Build modern and user-friendly web applications.
-- Become a professional Full-Stack Developer.
-- Develop strong digital marketing skills.
-- Improve problem-solving abilities.
-- Explore AI-powered development.
-- Contribute to open-source projects.
-- Create impactful digital solutions.
+- Build professional and modern websites.
+- Improve my frontend development skills.
+- Work on real-world projects.
+- Collaborate with developers and clients.
+- Grow as a professional Web Developer and Digital Marketer.
 
 ---
 
@@ -93,15 +89,11 @@ I enjoy building practical projects to strengthen my development skills and crea
 
 ---
 
-## 🤝 Connect With Me
+## 🌐 Connect With Me
 
-- **GitHub:** [Aimen Abbas](https://github.com/aimenabbas357-star)
+- **GitHub:** [aimenabbas357-star](https://github.com/aimenabbas357-star)
 - **Email:** aimenabbas357@gmail.com
 
 ---
 
-### 💫 My Motto
-
-"Building skills today, creating possibilities for tomorrow."
-
-⭐ Thanks for visiting my profile!
+### ✨ Keep Learning, Keep Building, Keep Growing!
